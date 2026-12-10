@@ -1,6 +1,4 @@
-<p align="center">
-  <img src="https://github.com/muhammad-fiaz/MaaagicUI/assets/75434191/4fa95721-7161-4f88-8056-cba5e9fe647d" alt="Maaagic UI Logo">
-</p>
+
 
 <h1 align="center">Maaagic UI</h1>
 
